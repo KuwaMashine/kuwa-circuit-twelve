@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK Circuit Twelve 0.1.amxd",
+      "name": "Kuwa Circuit Twelve 0.1.amxd",
+      "title": "Circuit Twelve",
+      "slug": "circuit-twelve",
+      "group": "sound-lab",
+      "published_before_sha256": "07c326b6b5a9a9cabc1ee6c45c27eee0c8278c11220a5c77ae094def44110b46",
+      "sha256": "3600e48eed517828e80f088c2dddc2635d6d0ef174a1468848886b6ced73e636",
+      "bytes": 853712,
+      "repository": "kuwa-circuit-twelve",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
